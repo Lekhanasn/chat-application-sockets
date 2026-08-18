@@ -1,0 +1,1 @@
+React public folder is generated automatically by react-scripts when using this project setup.

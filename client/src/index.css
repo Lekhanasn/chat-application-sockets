@@ -1,0 +1,49 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif; background: #f4f7fb; color: #172033; }
+button, input { font: inherit; }
+button { cursor: pointer; border: 0; }
+.landing, .app-shell { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+.landing { background: radial-gradient(circle at top, #dbeafe, #f4f7fb 45%); }
+.landing-card { width: min(460px, 100%); background: #fff; border-radius: 24px; padding: 34px; box-shadow: 0 18px 60px rgba(39, 63, 94, .15); }
+.brand-icon { width: 56px; height: 56px; border-radius: 18px; display: grid; place-items: center; background: #e8efff; font-size: 28px; margin-bottom: 16px; }
+h1 { margin: 0 0 8px; font-size: 30px; }
+.landing-card p { margin: 0 0 24px; color: #667085; line-height: 1.5; }
+.join-form { display: grid; gap: 16px; }
+.join-form label { display: grid; gap: 7px; font-size: 14px; font-weight: 600; }
+input { width: 100%; border: 1px solid #d9e0ea; border-radius: 12px; padding: 13px 14px; outline: none; transition: .2s; background: #fff; }
+input:focus { border-color: #5b7cfa; box-shadow: 0 0 0 3px rgba(91,124,250,.12); }
+button { border-radius: 12px; padding: 13px 18px; font-weight: 700; background: #4568e8; color: #fff; }
+button:hover { filter: brightness(.96); }
+.feature-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; color: #667085; font-size: 13px; }
+.feature-row span { background: #f4f6f9; padding: 7px 10px; border-radius: 999px; }
+.chat-card { width: min(1100px, 100%); height: min(760px, calc(100vh - 48px)); background: #fff; border-radius: 22px; box-shadow: 0 18px 60px rgba(39, 63, 94, .15); overflow: hidden; display: flex; flex-direction: column; }
+.chat-header { padding: 18px 22px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #edf1f6; }
+.chat-header h1 { font-size: 21px; }
+.subline { color: #667085; font-size: 13px; display: flex; align-items: center; gap: 7px; }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: #c5ccd7; display: inline-block; }
+.status-dot.online { background: #22c55e; }
+.secondary-btn { background: #eef2f7; color: #344054; padding: 9px 14px; }
+.chat-body { flex: 1; display: grid; grid-template-columns: 220px 1fr; min-height: 0; }
+.members-panel { border-right: 1px solid #edf1f6; padding: 18px; overflow: auto; }
+.members-panel h3 { margin: 0 0 16px; font-size: 14px; color: #475467; }
+.member { display: flex; align-items: center; gap: 10px; padding: 8px 0; font-size: 14px; }
+.avatar { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: #e8efff; color: #4568e8; font-weight: 800; }
+.conversation { display: flex; flex-direction: column; min-width: 0; }
+.messages { flex: 1; overflow-y: auto; padding: 24px; background: #fbfcfe; }
+.message-row { display: flex; margin-bottom: 12px; }
+.message-row.mine { justify-content: flex-end; }
+.message-bubble { max-width: min(70%, 560px); background: #fff; border: 1px solid #e8edf3; border-radius: 16px 16px 16px 4px; padding: 10px 13px; box-shadow: 0 4px 14px rgba(31,41,55,.04); line-height: 1.45; }
+.mine .message-bubble { background: #4568e8; color: #fff; border-color: #4568e8; border-radius: 16px 16px 4px 16px; }
+.message-meta { display: flex; justify-content: space-between; gap: 14px; margin-bottom: 4px; font-size: 11px; opacity: .75; }
+.system { justify-content: center; }
+.system-message { color: #7a8699; font-size: 12px; padding: 5px 10px; background: #eef2f7; border-radius: 999px; }
+.typing-line { min-height: 25px; padding: 4px 22px 0; font-size: 12px; color: #667085; }
+.message-form { display: flex; gap: 10px; padding: 14px 18px 18px; border-top: 1px solid #edf1f6; }
+.message-form input { flex: 1; }
+@media (max-width: 700px) {
+  .chat-card { height: calc(100vh - 24px); }
+  .members-panel { display: none; }
+  .chat-body { grid-template-columns: 1fr; }
+  .messages { padding: 16px; }
+  .message-bubble { max-width: 84%; }
+}
